@@ -1,0 +1,38 @@
+# Hi, I'm Jerry Abrams 👋
+
+**GRC, Third Party Risk, and Contract Management Leader | CISA | Lean Six Sigma Green Belt | PROSCI Certified Change Management Professional**
+
+I build governance, risk, and compliance programs where none existed. For 20 years I have worked in regulated healthcare and corporate organizations, including Medicaid managed care, health plan administration, and pharmacy benefit management, turning messy, informal processes into programs that are owned, measured, and audit ready.
+
+## What I do
+
+- **Third party risk management:** built an end to end Vendor Risk Management Program covering sourcing, vetting, onboarding, monitoring, and offboarding, with risk tiering, security questionnaires, scorecards, and annual attestations.
+- **Contract management:** negotiated IT, SaaS, and technology license agreements for an estimated $300K or more in annual savings, and managed the full contract lifecycle.
+- **Audits and controls:** led SOC 1, SOC 2, PCI DSS, and HITRUST audits end to end, and built control frameworks mapped across standards.
+- **Program building:** built compliance, enterprise risk, crisis management, and policy programs from the ground up.
+- **Change management:** led platform selections and rollouts from requirements and RFQs through adoption.
+
+## How I work
+
+- **Two sided vendor scorecards.** I track what the vendor promised and what we promised the vendor, because a vendor relationship has two sides.
+- **Contract shreds.** I break every agreement down paragraph by paragraph and assign an internal owner to every obligation, so nothing goes unowned or unmonitored.
+- **Evidence over assumptions.** I ask internal teams for evidence that they are getting what the contract promised, which turns vendor oversight into an ongoing internal audit.
+- **AI with human review.** I use tools like Claude, ChatGPT, and Copilot to speed up drafting and analysis, and I always review the output and keep confidential data out of unapproved tools.
+
+## Portfolio
+
+Sample templates and tools I am publishing here. All examples use fictional companies and data.
+
+- Vendor scorecard template (vendor SLAs, internal SLAs, and contract shred) *(coming soon)*
+- Contract shred template *(coming soon)*
+- Third party risk management toolkit: risk tiering, due diligence checklist, and security questionnaire *(coming soon)*
+- IT asset inventory template *(coming soon)*
+
+## Platforms I have used
+
+Compliance360 · Ostendio · Agiloft · VenMinder · Archer · NAVEX · Radar · SharePoint · DocuSign
+
+## Let's connect
+
+- LinkedIn: *(add your LinkedIn profile link here)*
+- Open to remote roles in GRC, third party risk, vendor management, and contract management.
