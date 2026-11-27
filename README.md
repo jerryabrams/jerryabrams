@@ -24,7 +24,7 @@ I build governance, risk, and compliance programs where none existed. For 20 yea
 Sample templates and tools I am publishing here. All examples use fictional companies and data.
 
 - **[Two Sided Vendor Scorecard](https://github.com/jerryabrams/two-sided-vendor-scorecard):** 13 tab Excel workbook with vendor and internal SLAs, weighted scoring, contract shred, risk file, and issue tracking
-- Contract shred template *(coming soon)*
+- **[Contract Shred Template](https://github.com/jerryabrams/contract-shred-template):** breaks an agreement down paragraph by paragraph, with an owner, due date, and evidence for every obligation, plus red flag checks for evergreen and auto renewal terms
 - Third party risk management toolkit: risk tiering, due diligence checklist, and security questionnaire *(coming soon)*
 - IT asset inventory template *(coming soon)*
 
