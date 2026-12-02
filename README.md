@@ -37,4 +37,5 @@ Compliance360 · Ostendio · Agiloft · VenMinder · Archer · NAVEX · Radar ·
 ## Let's connect
 
 - LinkedIn: www.linkedin.com/in/jerry-abrams
+- Blog: [jerryabrams.github.io](https://jerryabrams.github.io)
 - Open to remote roles in GRC, third party risk, vendor management, and contract management.
