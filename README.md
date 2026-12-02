@@ -27,6 +27,7 @@ Sample templates and tools I am publishing here. All examples use fictional comp
 - **[Contract Shred Template](https://github.com/jerryabrams/contract-shred-template):** breaks an agreement down paragraph by paragraph, with an owner, due date, and evidence for every obligation, plus red flag checks for evergreen and auto renewal terms
 - **[Vendor Contract Toolkit](https://github.com/jerryabrams/vendor-contract-toolkit):** healthcare friendly MSA, PSA with Statement of Work, and vendor data destruction attestation templates in Word and PDF
 - **[PCI DSS Audit Readiness Tracker](https://github.com/jerryabrams/pci-dss-readiness-tracker):** Excel tracker for PCI DSS v4.0.1 assessments with evidence, owners, frequency, due dates, assessor portal, and a readiness dashboard
+- **[Quarterly Vendor Review Template](https://github.com/jerryabrams/quarterly-vendor-review-template):** Excel workbook for quarterly vendor reviews with two sided SLAs, issues and corrective actions, evidence tracking, renewal outlook, and an automation guide
 - Third party risk management toolkit: risk tiering, due diligence checklist, and security questionnaire *(coming soon)*
 - IT asset inventory template *(coming soon)*
 
