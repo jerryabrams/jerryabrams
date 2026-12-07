@@ -29,6 +29,7 @@ Sample templates and tools I am publishing here. All examples use fictional comp
 - **[PCI DSS Audit Readiness Tracker](https://github.com/jerryabrams/pci-dss-readiness-tracker):** Excel tracker for PCI DSS v4.0.1 assessments with evidence, owners, frequency, due dates, assessor portal, and a readiness dashboard
 - **[Quarterly Vendor Review Template](https://github.com/jerryabrams/quarterly-vendor-review-template):** Excel workbook for quarterly vendor reviews with two sided SLAs, issues and corrective actions, evidence tracking, renewal outlook, and an automation guide
 - **[IT Vendor Due Diligence Checklist](https://github.com/jerryabrams/it-vendor-due-diligence-checklist):** Excel checklist with risk tiers, required documents by tier, vendor staff screening, expiration tracking, and a ready to onboard dashboard
+- **[Breach Notification Tracker](https://github.com/jerryabrams/breach-notification-tracker):** Excel tracker for data breach response with state, client, and member notices, a 24 step playbook checklist, tasks and owners, remediation, and a dashboard 
 - IT asset inventory template *(coming soon)*
 
 ## Platforms I have used
